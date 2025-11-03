@@ -1,0 +1,15 @@
+# gateway/hosting_cloudflare/wrangler.toml
+name = "bgmi-gateway"
+main = "index.js"
+compatibility_date = "2025-11-03"
+
+# You can set D1 binding later if you wish to access a shared DB,
+# or keep none for now. Environment variables below can be set
+# either in this file (not recommended for secrets) or in the
+# Cloudflare dashboard (recommended).
+
+# Example of local env for development (optional)
+# env = { JWT_SECRET = "dev_gateway_secret" }
+
+# When using `wrangler publish` locally, you can use `wrangler dev --env dev`
+# and a separate [env.dev] block to override variables for local testing.
